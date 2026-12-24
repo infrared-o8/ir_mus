@@ -29,6 +29,9 @@
     ],
     "ytVideoStream": [
       "ytstream-download-youtube-videos.p.rapidapi.com"
+    ],
+    "spotifyRecommendations": [
+      "spotify23.p.rapidapi.com"
     ]
   },
   "pipedInstances": [
