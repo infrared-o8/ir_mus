@@ -1,7 +1,7 @@
 {
-  "versionCode": 1004,
-  "versionName": "1.7.5-beta.4",
-  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.5-beta.4/InfraredMusic-1.7.5-beta.4.apk",
-  "changelog": "Beta checkpoint 1.7.5-beta.4\n\n\u2022 fix(beta): prevent ShuffleBagState R8/Gson NPE and add persistent update download UI\n\u2022 feat(beta): playlist detail like button, Year in review link, full settings search\n\u2022 ci(beta): use IR_MUS_TOKEN secret and add fail-fast check\n\u2022 feat: beta update channel, configurable notification slot, prayer location, playlist routing\n\u2022 Fix SleekDialog confirm message overflow so action buttons stay visible",
+  "versionCode": 1005,
+  "versionName": "1.7.5-beta.5",
+  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.5-beta.5/InfraredMusic-1.7.5-beta.5.apk",
+  "changelog": "Beta checkpoint 1.7.5-beta.5\n\n\u2022 feat(beta): crash-loop RescueUpdateActivity and early background update notification\n\u2022 fix(beta): prevent ShuffleBagState R8/Gson NPE and add persistent update download UI\n\u2022 feat(beta): playlist detail like button, Year in review link, full settings search\n\u2022 ci(beta): use IR_MUS_TOKEN secret and add fail-fast check\n\u2022 feat: beta update channel, configurable notification slot, prayer location, playlist routing",
   "forceUpdate": false
 }
