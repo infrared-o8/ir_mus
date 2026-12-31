@@ -63,5 +63,6 @@
   "firebaseDbUrl": "https://irmusic-41665-default-rtdb.asia-southeast1.firebasedatabase.app",
   "is_downloader_enabled": true,
   "discovery_refresh_cooldown_sec": 60,
-  "laptop_bridge_url": "https://zeeeman.tailb0ae90.ts.net"
+  "laptop_bridge_url": "https://zeeeman.tailb0ae90.ts.net",
+  "laptop_bridge_token": "7d3c088eb2445d6df3b79c5d7eb10854124287d4eb1534fe"
 }
