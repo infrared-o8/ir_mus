@@ -1,7 +1,7 @@
 {
-  "versionCode": 2009,
-  "versionName": "1.7.6-beta.9",
-  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.6-beta.9/InfraredMusic-1.7.6-beta.9.apk",
-  "changelog": "Beta checkpoint 1.7.6-beta.9\n\n\u2022 feat(beta): one-time Beta opt-in prompt; cap cloud fallback heap to 3.5G [skip ci]\n\u2022 fix(downloads): route Spotify MP3 downloads through yt-dlp Laptop Bridge [skip ci]\n\u2022 ci(release): cap cloud runner heap to 3.5G + in-process Kotlin; include backup hardening [skip ci]\n\u2022 feat: v1.7.5 Home shelves redesign, online recommendations, player fixes, cloud stable workflow [skip ci]\n\u2022 ci(beta): auto-fallback to ubuntu-latest if self-hosted build fails",
+  "versionCode": 2010,
+  "versionName": "1.7.6-beta.10",
+  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.6-beta.10/InfraredMusic-1.7.6-beta.10.apk",
+  "changelog": "Beta checkpoint 1.7.6-beta.10\n\n\u2022 chore(audit): AUDIT_REPORT, harden LocalStreamBufferCache, opaque mini-player, remove dup script [skip ci]\n\u2022 feat(beta): one-time Beta opt-in prompt; cap cloud fallback heap to 3.5G [skip ci]\n\u2022 fix(downloads): route Spotify MP3 downloads through yt-dlp Laptop Bridge [skip ci]\n\u2022 ci(release): cap cloud runner heap to 3.5G + in-process Kotlin; include backup hardening [skip ci]\n\u2022 feat: v1.7.5 Home shelves redesign, online recommendations, player fixes, cloud stable workflow [skip ci]",
   "forceUpdate": false
 }
