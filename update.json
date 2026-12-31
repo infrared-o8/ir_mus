@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.7.3",
-  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/v1.7.3/app-release.apk",
-  "changelog": "• New procedural Look Engine for Library & Home playlists (Tiles, Covers, Mixed, List).\n• Subtle bass-reactive album-art glow & backdrop booster.\n• Redesigned Sleek Prayer times sheet with per-prayer timing.\n• Smoother spring animations & expanded backup/restore.\n• Fixed live DSP effects, background toggles, tag editor hang & update dialog scrolling."
+  "versionCode": 1100,
+  "versionName": "1.7.5",
+  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/v1.7.5/app-release.apk",
+  "changelog": "• Complete Sleek Home feed redesign with dynamic shelves engine: Time-of-day mix, Because you played radio, Made for you, Recently added, Your artists, Albums, This week stats chart, Your videos & Tidy your library.\n• Home shelves settings (Density, Greeting, per-shelf & Modes chip toggles, Reset Home) plus long-press Hide with Undo.\n• Opt-in online recommendation shelves (Recommended & Based on what you searched) with one-time consent card, Not interested controls, duration badges & smart filtering.\n• In-place Beta update channel with persistent download UI and Crash-loop Rescue Mode.\n• Direct Spotify audio streaming via yt-dlp Laptop Bridge, playlist URL routing & Sleek Download Queue redesign with expandable full error text.\n• Configurable Live Notification / Now Bar right slot (Shuffle or Repeat Off/One/All) & in-sheet Prayer Location setup.\n• Fixed backup/restore liked-songs overwrite, R8/Gson Home crash, player vertical ambient glow streak, crossfade zoom respecting Animated artwork setting, and debug-vs-release update signature conflicts."
 }
