@@ -1,7 +1,7 @@
 {
-  "versionCode": 2012,
-  "versionName": "1.7.6-beta.12",
-  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.6-beta.12/InfraredMusic-1.7.6-beta.12.apk",
-  "changelog": "Beta checkpoint 1.7.6-beta.12\n\n\u2022 feat(beta.12): collapsible headers, top liquid pill with AGSL ripples & spring physics, 5-band EQ, library filters, queue tools, lyrics offset/sidecar, micro-fade, auto-backup, focus & output profiles\n\u2022 feat(beta.11): home artists artwork, online shimmers, realtime jump back in, accessibility index bar, BT auto-restore, polkadot controls & fixes\n\u2022 feat(home,cleanup): add /api/trending & F5 shelf, remove Cobalt & stale files, swap cover animation defaults [skip ci]\n\u2022 chore(audit): AUDIT_REPORT, harden LocalStreamBufferCache, opaque mini-player, remove dup script [skip ci]\n\u2022 feat(beta): one-time Beta opt-in prompt; cap cloud fallback heap to 3.5G [skip ci]",
+  "versionCode": 2013,
+  "versionName": "1.7.6-beta.13",
+  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.6-beta.13/InfraredMusic-1.7.6-beta.13.apk",
+  "changelog": "Beta checkpoint 1.7.6-beta.13\n\n\u2022 feat(beta.13): M3U8/CSV export & import, steerable discovery & artist blocklist, ListenBrainz/Last.fm scrobbler, PlayerActivity art race fix & Ambient RuntimeShader fix\n\u2022 fix(release,home): include versionName+versionCode in APK filenames & isolate OnlineShimmerCardAdapter viewType\n\u2022 feat(beta.12): collapsible headers, top liquid pill with AGSL ripples & spring physics, 5-band EQ, library filters, queue tools, lyrics offset/sidecar, micro-fade, auto-backup, focus & output profiles\n\u2022 feat(beta.11): home artists artwork, online shimmers, realtime jump back in, accessibility index bar, BT auto-restore, polkadot controls & fixes\n\u2022 feat(home,cleanup): add /api/trending & F5 shelf, remove Cobalt & stale files, swap cover animation defaults [skip ci]",
   "forceUpdate": false
 }
