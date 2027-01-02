@@ -1,7 +1,7 @@
 {
-  "versionCode": 2014,
-  "versionName": "1.7.6-beta.14",
-  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.6-beta.14/InfraredMusic-1.7.6-beta.14-2014.apk",
-  "changelog": "Beta checkpoint 1.7.6-beta.14\n\n\u2022 chore(ci): match versioned APK filename in build-local job [skip ci]\n\u2022 feat(beta.13): M3U8/CSV export & import, steerable discovery & artist blocklist, ListenBrainz/Last.fm scrobbler, PlayerActivity art race fix & Ambient RuntimeShader fix\n\u2022 fix(release,home): include versionName+versionCode in APK filenames & isolate OnlineShimmerCardAdapter viewType\n\u2022 feat(beta.12): collapsible headers, top liquid pill with AGSL ripples & spring physics, 5-band EQ, library filters, queue tools, lyrics offset/sidecar, micro-fade, auto-backup, focus & output profiles\n\u2022 feat(beta.11): home artists artwork, online shimmers, realtime jump back in, accessibility index bar, BT auto-restore, polkadot controls & fixes",
+  "versionCode": 2015,
+  "versionName": "1.7.6-beta.15",
+  "downloadUrl": "https://github.com/infrared-o8/ir_mus/releases/download/beta-v1.7.6-beta.15/InfraredMusic-1.7.6-beta.15-2015.apk",
+  "changelog": "Beta checkpoint 1.7.6-beta.15\n\n\u2022 feat(beta.14): glassmorphic Discover screen, ReccoBeats+Last.fm+ListenBrainz discovery, Lyrica+LRCLIB lyrics, playlist naming & destination picker, seamless liquid loop & FFT EQ, BT wake pre-roll, faster start buffer, ads off + infinite tokens [skip ci]\n\u2022 chore(ci): match versioned APK filename in build-local job [skip ci]\n\u2022 feat(beta.13): M3U8/CSV export & import, steerable discovery & artist blocklist, ListenBrainz/Last.fm scrobbler, PlayerActivity art race fix & Ambient RuntimeShader fix\n\u2022 fix(release,home): include versionName+versionCode in APK filenames & isolate OnlineShimmerCardAdapter viewType\n\u2022 feat(beta.12): collapsible headers, top liquid pill with AGSL ripples & spring physics, 5-band EQ, library filters, queue tools, lyrics offset/sidecar, micro-fade, auto-backup, focus & output profiles",
   "forceUpdate": false
 }
